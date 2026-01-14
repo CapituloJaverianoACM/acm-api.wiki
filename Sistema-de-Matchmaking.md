@@ -48,6 +48,7 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
+    autonumber
     participant S as System
     participant CTM as Contest Tree Manager
     participant M as Mongo
