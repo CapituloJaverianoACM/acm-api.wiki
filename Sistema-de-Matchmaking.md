@@ -1,4 +1,4 @@
-## Crear un arbol de matchmaking
+# Crear un arbol de matchmaking
 
 ```mermaid
 sequenceDiagram
