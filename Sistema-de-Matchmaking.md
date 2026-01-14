@@ -44,4 +44,21 @@ sequenceDiagram
     MH-->>-RH: ack
     RH-->>-API: ack
 ```
+# Contest tree manager
 
+```mermaid
+sequenceDiagram
+    participant S as System
+    participant CTM as Contest Tree Manager
+    participant M as Mongo
+
+    S->>+CTM: getTreeByContest()
+    
+    alt if tree is in memory
+        CTM-->>S: tree
+    else else
+        CTM->>+M: getTreeByContest()
+        M-->>-CTM: tree
+        CTM-->>-S: tree
+    end
+```
