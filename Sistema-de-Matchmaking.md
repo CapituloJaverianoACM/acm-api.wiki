@@ -2,6 +2,7 @@
 
 ```mermaid
 sequenceDiagram
+    autonumber
     participant post as POST /matchmaking/create
     participant matchmaking as Matchmaking Handler
     participant participation as Participation Handler
