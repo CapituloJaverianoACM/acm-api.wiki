@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     class Activity {
         +String title
@@ -89,3 +90,4 @@ classDiagram
     CreateMatchmaking ..> Matchmaking : creates 
     ContestIdParam ..> Contest : identifies
     ContestIdParam --> NumericString
+```
